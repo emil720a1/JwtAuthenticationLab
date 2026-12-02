@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторна: JWT-автентифікація</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+<main class="card">
+    <span class="badge">JAVA · APPLICATION SECURITY</span>
+    <h1>Вхід за токеном</h1>
+    <p>Навчальна демонстрація: увійдіть і перевірте доступ до захищеного ресурсу.</p>
+    <div class="example">Тестові дані: <strong>student</strong> / <strong>DemoPass123</strong></div>
+    <form id="login-form">
+        <label for="username">Логін</label>
+        <input id="username" name="username" autocomplete="username" required>
+        <label for="password">Пароль</label>
+        <input id="password" name="password" type="password" autocomplete="off" required>
+        <button type="submit">Увійти та отримати токен</button>
+    </form>
+    <p id="login-result" role="status"></p>
+    <section aria-labelledby="token-title">
+        <h2 id="token-title">Токен доступу</h2>
+        <p>Токен діє 2 хвилини. Він зберігається лише в пам’яті цієї сторінки.</p>
+        <textarea id="token" rows="5" readonly aria-label="Токен доступу"></textarea>
+        <button id="access-button" type="button" class="secondary">Перевірити доступ</button>
+        <p id="access-result" role="status"></p>
+    </section>
+    <small>Демонстраційний застосунок працює локально та не створює облікових записів.</small>
+</main>
+</body>
+</html>

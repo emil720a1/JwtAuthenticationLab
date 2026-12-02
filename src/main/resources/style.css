@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f6fa; color: #1c2a3d; font: 16px system-ui, sans-serif; }
+.card { max-width: 650px; margin: 48px auto; padding: 36px; background: white; border-radius: 16px; box-shadow: 0 12px 35px #1c2a3d19; }
+.badge { font-size: 12px; letter-spacing: .08em; font-weight: 700; color: #3463ad; }
+h1 { font-size: 30px; margin: 12px 0; }
+h2 { margin-top: 28px; font-size: 20px; }
+p, small { color: #536174; line-height: 1.5; }
+.example { padding: 12px; border-radius: 8px; background: #eef4ff; margin: 20px 0; }
+label { display: block; font-weight: 600; margin: 16px 0 6px; }
+input, textarea { width: 100%; padding: 11px; border: 1px solid #a9b7c9; border-radius: 7px; font: inherit; }
+textarea { font: 13px monospace; overflow-wrap: anywhere; }
+button { margin-top: 18px; padding: 12px 18px; color: white; background: #285fbd; border: 0; border-radius: 7px; font: inherit; cursor: pointer; }
+.secondary { color: #285fbd; background: #e9f0ff; }
+@media (max-width: 700px) { .card { margin: 0; min-height: 100vh; padding: 24px; border-radius: 0; } }
